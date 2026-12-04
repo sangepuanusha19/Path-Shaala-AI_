@@ -1,0 +1,6 @@
+{
+  "name": "PathShaala AI",
+  "description": "Career-planning dashboard for students and parents in Telangana (TG) and Andhra Pradesh (AP) with verified official portal rules, interactive 8-stage roadmaps, and consent-gated planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
